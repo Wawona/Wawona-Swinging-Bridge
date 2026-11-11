@@ -19,7 +19,7 @@ jobs:
         run: grep -E 'actions/workflows/.+/badge\.svg' README.md
   eval:
     name: flake eval (instantiation)
-    runs-on: macos-15
+    runs-on: macos-27
     steps:
       - uses: actions/checkout@v5
       - uses: DeterminateSystems/nix-installer-action@main
@@ -47,7 +47,7 @@ jobs:
 
   build:
     name: build anowaw (macOS)
-    runs-on: macos-15
+    runs-on: macos-27
     needs: [eval, abi-anchors]
     steps:
       - uses: actions/checkout@v5
